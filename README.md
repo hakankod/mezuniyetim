@@ -4,7 +4,7 @@
 > r google colab e aktarılmış teachable mechine projesi
 ## Projemin türü:
 > Bilgisayarla görü
-- Veri setleri
-- Bilgisayarla görü modellerinin eğitimi ve doğrulanması
-- CV kütüphaneleri
-- Makine öğrenmesinin temelleri
+> Veri setleri
+> Bilgisayarla görü modellerinin eğitimi ve doğrulanması
+> CV kütüphaneleri
+> Makine öğrenmesinin temelleri
